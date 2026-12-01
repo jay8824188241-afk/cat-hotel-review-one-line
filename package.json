@@ -1,0 +1,1 @@
+{"description":"Cat Hotel Review: One Line, No Mercy — a one-line hotel review written in a cat's voice, rating its human on food, bed, staff and service.","license":"MIT","main":"main.ts","name":"cat-hotel-review-one-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
